@@ -1,0 +1,22 @@
+# Sliced output and raw G-code (regenerate with the slicer commands in README.md)
+*.gcode
+*.gcode.3mf
+
+# 3MF projects and archives
+*.3mf
+*.zip
+
+# Printer status / upload logs (can contain printer identifiers)
+*status*.json
+upload*.json
+poll_*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*-venv/
+
+# Scratch / caches
+*.pkl
+.DS_Store
