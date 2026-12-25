@@ -53,8 +53,10 @@ Sliced result for the v2 box plus honeycomb lid: 2h 6m 26s, 65.62 g, white PETG 
 ## Profiles (`profiles/`)
 
 - `machine_H2C_0.4_stock_gcode_v2.json`: H2C machine profile with the stock start G-code (loads AMS filament and heats the nozzle to the filament temperature), 1.0 mm retraction.
-- `filament_PETG_Matte_white_H2C_v2.json`: Bambu PETG Matte, white, 238 C.
+- `filament_PETG_Matte_white_H2C_v2.json`: Bambu PETG Matte, white, 238 C (by-object box prints).
+- `filament_PETG_Matte_white_H2C_combo_v2.json`: Bambu PETG Matte, white, 248 C initial layer / 240 C layers 2+, 75 C initial Textured PEI bed / 70 C layers 2+ (stronger first-layer adhesion on full multi-part plates).
 - `process_uno_box_v2.json`: 0.20 mm layers, 2 walls, 15% gyroid infill, supports off, 5 mm outer brim, print by object, filament mapped manually to the right nozzle (`filament_map` 2). Used for the UNO box v2 and the poker deck box.
+- `process_combo_v2.json`: Same anti-stringing settings (`reduce_crossing_wall: 1`, wipe, aligned seam, slower overhangs) switched to print by layer with slower first-layer speeds (35 mm/s walls, 50 mm/s infill) for full combined plates (UNO box + lid, poker box + lid, and tabletop rack).
 
 ## Slicing (Bambu Studio CLI)
 
